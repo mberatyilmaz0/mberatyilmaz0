@@ -18,13 +18,15 @@ Next.js, React, TypeScript, PostgreSQL, Prisma · [Kaynak kod](https://github.co
 
 ### [Kökten AgroTech](https://koktenagrotech.com) · 4 kişilik ekip
 
-Tarım makineleri üreticisi için kurumsal site ve ürün kataloğu. Yayında.
+Tarım makineleri üreticisi için kurumsal site, ürün kataloğu ve yönetim paneli. Yayında.
+Yönetim panelini, kullanıcı işlemlerini ve sitenin CSS/JavaScript dosyalarını geliştirdim.
 
-- Veritabanından beslenen, kategoriye göre filtrelenen ürün kataloğu ve ürün detay sayfaları
-- Ürünlerin ve teklif taleplerinin yönetildiği yönetim paneli
-- Teklif sepeti, üye girişi ve kaydı, WhatsApp ile hızlı iletişim
+- Ürün, kategori, teklif, üye ve site içeriği yönetimi; işlem geçmişi ve bakım modu bulunan yönetim paneli
+- Müşteri tekliflerine panelden e-postayla yanıt verme (PHPMailer)
+- Hesabım ve teklif sepeti sayfaları; e-postayla gönderilen, süreli ve tek kullanımlık şifre sıfırlama bağlantısı
+- PDO hazırlanmış sorgular ve `password_hash` ile güvenli kimlik doğrulama
 
-PHP, MySQL, HTML, CSS, JavaScript
+PHP, MySQL, HTML, CSS, JavaScript, PHPMailer · [Kaynak kod](https://github.com/mberatyilmaz0/kokten-agrotech-portfolio)
 
 ## Kullandığım teknolojiler
 
@@ -38,7 +40,7 @@ PHP, MySQL, HTML, CSS, JavaScript
 ## Deneyim
 
 **Serbest Web Geliştirici** · 2025 – 2026
-Turkish Global Jobs ve Kökten AgroTech projeleri.
+Turkish Global Jobs (tek başıma) ve Kökten AgroTech (4 kişilik ekipte yönetim paneli ve kullanıcı işlemleri).
 
 **ESHOT Genel Müdürlüğü, Yazılım Birimi** · Stajyer · Eylül 2023 – Haziran 2024
 C# ve .NET eğitimi aldım; kurumsal bir yazılım ekibinin iş akışını yakından gözlemledim.
